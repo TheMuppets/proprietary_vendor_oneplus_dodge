@@ -1098,6 +1098,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/dodge/proprietary/odm/lib64/camera/libafCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam2.bin \
     vendor/oneplus/dodge/proprietary/odm/lib64/camera/libafCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam3.bin \
     vendor/oneplus/dodge/proprietary/odm/lib64/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam0.bin \
+    vendor/oneplus/dodge/proprietary/odm/lib64/camera/libpdCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam1.bin \
     vendor/oneplus/dodge/proprietary/odm/lib64/camera/libpdCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam2.bin \
     vendor/oneplus/dodge/proprietary/odm/lib64/camera/libpdCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam3.bin \
     vendor/oneplus/dodge/proprietary/odm/lib64/camera/revision.txt:$(TARGET_COPY_OUT_ODM)/lib64/camera/revision.txt \
@@ -1419,6 +1420,7 @@ PRODUCT_PACKAGES += \
     com.qti.qseeutils \
     com.qti.settings.sm8750 \
     com.qti.stats.common \
+    com.qti.stats.sotr \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.nonlinearmapper \
@@ -1464,6 +1466,7 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libcommonchiutils \
     libdepthcomputation \
+    libdscaalgo \
     libhdr10plus \
     libhdr_stub \
     libhme \
@@ -1524,6 +1527,7 @@ PRODUCT_PACKAGES += \
     libQnnHtpPrepare.aiframe \
     libQnnHtpV79Stub.aiframe \
     libQnnSystem.aiframe \
+    libaiboost_litert \
     libaiboost_qnn_external_delegate \
     libqcom_llm \
     libtransformer_lite \
@@ -1670,6 +1674,7 @@ PRODUCT_PACKAGES += \
     libocce3a \
     libocompression \
     liboplus_audiox \
+    liboplus_lightsensorprovider \
     liboplusdfx \
     libopluspdparam \
     liboprec_audrec \
