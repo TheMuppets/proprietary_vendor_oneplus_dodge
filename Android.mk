@@ -23,7 +23,6 @@ $(call add-radio-file-sha1-checked,radio/modem.img,f4efeba941e31c5661cb4d09db457
 $(call add-radio-file-sha1-checked,radio/oplus_sec.img,0f92f5096cb77789a774cbca097068e42b11ffdd)
 $(call add-radio-file-sha1-checked,radio/pdp.img,8c2a8b9a5cd8db6adf9cd906861ccceba090f1f4)
 $(call add-radio-file-sha1-checked,radio/pdp_cdb.img,b1c9584cd9396e106b0dbb9dabdd72229b6c1e27)
-$(call add-radio-file-sha1-checked,radio/pvmfw.img,39db0a76c122d8fcc889cedbb667e5e6b0e76070)
 $(call add-radio-file-sha1-checked,radio/qupfw.img,892a97e70c32e5234a6b3f6371c06bb255690cf5)
 $(call add-radio-file-sha1-checked,radio/shrm.img,ec26912c848a799d02a04f42db300d35af2382d9)
 $(call add-radio-file-sha1-checked,radio/soccp_dcd.img,a880a78ebcefdf058e339f8284411771673d6fc9)
